@@ -21,6 +21,11 @@ public:
         return TF_WEAPON_NONE;
     }
 
+#ifdef TF_CLIENT_DLL
+    virtual bool ValidateEntityAttachedToPlayer(bool& bShouldRetry) OVERRIDE;
+#endif
+    virtual void Precache(void) OVERRIDE;
+    virtual void Spawn(void) OVERRIDE;
     virtual void PrimaryAttack(void) OVERRIDE;
     virtual void SecondaryAttack(void) OVERRIDE;
 };

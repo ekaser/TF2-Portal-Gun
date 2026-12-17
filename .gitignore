@@ -27,5 +27,9 @@ src/game/protobuf_include.vpc
 
 
 #game
-!game/
+!game
 game/*
+!game/mod_tf
+game/mod_tf/*
+!game/mod_tf/models
+!game/mod_tf/scripts

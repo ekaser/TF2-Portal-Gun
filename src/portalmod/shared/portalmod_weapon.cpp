@@ -2,17 +2,8 @@
 #include "cbase.h"
 #include "portalmod_weapon.h"
 
+
 CREATE_SIMPLE_WEAPON_TABLE(TFPortalGun, tf_weapon_portalgun)
-
-#ifndef CLIENT_DLL
-BEGIN_DATADESC(CTFPortalGun)
-END_DATADESC()
-#endif
-
-//Constructor
-CTFPortalGun::CTFPortalGun()
-{
-}
 
 void CTFPortalGun::PrimaryAttack(void)
 {
@@ -23,3 +14,24 @@ void CTFPortalGun::SecondaryAttack(void)
 {
     // Secondary portal
 }
+
+void CTFPortalGun::Precache(void)
+{
+    BaseClass::Precache();
+}
+
+void CTFPortalGun::Spawn(void)
+{
+    BaseClass::Spawn();
+}
+
+#ifdef TF_CLIENT_DLL
+
+bool CTFPortalGun::ValidateEntityAttachedToPlayer(bool& bShouldRetry)
+{
+    bShouldRetry = false;
+    //allow non-economy item
+    return true;
+}
+
+#endif

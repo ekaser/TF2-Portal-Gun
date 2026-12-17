@@ -1,0 +1,27 @@
+WeaponData
+{
+    "printname"         "Portal Gun"
+
+    "viewmodel"         "models/weapons/v_portalgun.mdl"
+    "playermodel"       "models/weapons/w_portalgun.mdl"
+
+    "anim_prefix"       "primary"
+
+    "bucket"            "0"
+    "bucket_position"   "0"
+
+    "clip_size"         "-1"
+    "primary_ammo"      "None"
+    "secondary_ammo"    "None"
+
+    "weight"            "0"
+    "item_flags"        "0"
+
+    "WeaponType"        "primary"
+
+    "Damage"            "0"
+    "Range"             "8192"
+    "BulletsPerShot"    "0"
+    "Spread"            "0"
+    "TimeFireDelay"     "0.5"
+}
