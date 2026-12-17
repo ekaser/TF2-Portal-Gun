@@ -1,7 +1,6 @@
 //Generic server side mod code - cpp
 #include "cbase.h"
 #include "portalmod_shared.h"
-#include "cbase.h"
 #include "tf_player.h"
 #include "tf_weaponbase.h"
 
