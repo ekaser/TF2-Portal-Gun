@@ -28,6 +28,7 @@ public:
     virtual void Spawn(void) OVERRIDE;
     virtual void PrimaryAttack(void) OVERRIDE;
     virtual void SecondaryAttack(void) OVERRIDE;
+    virtual void ItemPostFrame(void) OVERRIDE;
 };
 
 #endif
