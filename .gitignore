@@ -1,11 +1,31 @@
-# Ignore everything in the root directory
+#Allowlist
 /*
 
-# Re-include specific root files
-!.gitignore
 
-# To re-include a deeply nested folder, you must un-ignore every parent folder along the path:
+#root
+!.gitignore
+!README.md
+
+
+#src
 !src/
 src/*
 !src/createallprojects.bat
 !src/portalmod/
+
+
+!src/game/server
+src/game/server/*
+!src/game/server/server_tf.vpc
+
+!src/game/client
+src/game/client/*
+!src/game/client/client_tf.vpc
+
+src/game/shared
+src/game/protobuf_include.vpc
+
+
+#game
+!game/
+game/*
