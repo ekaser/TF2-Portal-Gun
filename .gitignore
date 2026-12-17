@@ -1,0 +1,11 @@
+# Ignore everything in the root directory
+/*
+
+# Re-include specific root files
+!.gitignore
+
+# To re-include a deeply nested folder, you must un-ignore every parent folder along the path:
+!src/
+src/*
+!src/createallprojects.bat
+!src/portalmod/
